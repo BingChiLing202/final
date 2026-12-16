@@ -20,10 +20,49 @@ form {
 }
 
 img {
-    width: 500px;
+   width: 500px; 
     height: 500px;
 }
 
 h2 {
     font-size: 50px;
+    padding: 10px 10px 5px 5px;
+    background-color: antiquewhite;
+    border: 5px solid blue;
+}
+
+.description {
+    font-size: 50px;
+}
+
+.zijiecool {
+    font-size: 50px;
+    color: red;
+}
+
+#chen {
+    width: 1000px;
+}
+
+.lili {
+    display: flex;
+    flex-direction: row;
+    padding: 10px 10px 5px 5px;
+    background-color: lightblue;
+    border: 5px solid black;
+}
+
+
+@media (max-width: 800px) {
+    .description {
+        display: none
+    }
+
+    #hello {
+        flex-direction: column;
+    }
+
+    #chen {
+        flex-direction: column;
+    }
 }

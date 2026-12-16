@@ -69,11 +69,13 @@ function search(){
     filterAnime.forEach(anime => {
         animesContainer.innerHTML +=`
         <div class="zijie">
-            <img class='anime' src='${anime.image}' alt='${anime.name}'
+            <img class='anime' src='${anime.image}' alt='${anime.name}'>
             <div id='chen'>
                 <h2>${anime.name}</h2>
-                <div class='zijiecool'>${anime.rating}</div>
-                <p class='description'>${anime.description}</p>
+                <div class='lili'>
+                    <div class='zijiecool'>${anime.rating}</div>
+                    <p class='description'>${anime.description}</p>
+                </div>
             </div>
         </div>
         `
